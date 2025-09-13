@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroAI - Smart Crop Recommender</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .hindi-text { font-family: 'Noto Sans Devanagari', system-ui, sans-serif; }
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@300;400;500;600;700&display=swap');
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="h-8 w-8 bg-gradient-to-br from-green-500 to-green-700 rounded-lg flex items-center justify-center mr-2">
+                        <span class="text-white font-bold text-lg">🌱</span>
+                    </div>
+                    <span class="text-xl font-bold bg-gradient-to-r from-green-600 to-green-800 bg-clip-text text-transparent">
+                        AgroAI
+                    </span>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <button id="languageToggle" class="p-2 text-gray-600 hover:text-green-600 transition-colors duration-200">
+                        🌐
+                    </button>
+                    <button id="loginBtn" class="text-gray-700 hover:text-green-600 px-3 py-2 text-sm font-medium transition-colors duration-200">
+                        Sign In
+                    </button>
+                    <button id="registerBtn" class="bg-green-600 hover:bg-green-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200">
+                        Sign Up
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="min-h-screen">
+        <!-- Hero Section -->
+        <section class="relative bg-gradient-to-br from-green-50 to-yellow-50 py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-6" id="heroTitle">
+                    AgroAI – Smart Crop Recommender
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-600 mb-8 max-w-3xl mx-auto" id="heroSubtitle">
+                    Empowering farmers with AI-driven agricultural insights
+                </p>
+                <p class="text-lg text-gray-500 mb-12 max-w-4xl mx-auto" id="heroDescription">
+                    Get personalized crop recommendations, disease detection, and farming advice powered by artificial intelligence.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button id="getStartedBtn" class="bg-green-600 hover:bg-green-700 text-white font-medium py-3 px-8 rounded-lg text-lg inline-flex items-center justify-center transition-colors duration-200">
+                        Get Started
+                        <svg class="ml-2 h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                        </svg>
+                    </button>
+                    <button id="learnMoreBtn" class="border-2 border-green-600 text-green-600 hover:bg-green-600 hover:text-white font-medium py-3 px-8 rounded-lg text-lg inline-flex items-center justify-center transition-colors duration-200">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4" id="featuresTitle">
+                        Key Features
+                    </h2>
+                    <p class="text-lg text-gray-600 max-w-2xl mx-auto" id="featuresSubtitle">
+                        Discover advanced agricultural tools powered by artificial intelligence
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Crop Recommendation -->
+                    <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6 hover:shadow-md transition-shadow duration-200 cursor-pointer" onclick="showCropRecommendation()">
+                        <div class="inline-flex items-center justify-center w-12 h-12 bg-green-100 rounded-lg mb-4">
+                            <svg class="h-6 w-6 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3" id="cropTitle">
+                            Smart Crop Recommendations
+                        </h3>
+                        <p class="text-gray-600" id="cropDescription">
+                            Get AI-powered crop suggestions based on your soil conditions and weather data.
+                        </p>
+                    </div>
+
+                    <!-- Disease Detection -->
+                    <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6 hover:shadow-md transition-shadow duration-200 cursor-pointer" onclick="showDiseaseDetection()">
+                        <div class="inline-flex items-center justify-center w-12 h-12 bg-red-100 rounded-lg mb-4">
+                            <svg class="h-6 w-6 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3" id="diseaseTitle">
+                            Disease Detection
+                        </h3>
+                        <p class="text-gray-600" id="diseaseDescription">
+                            Upload leaf images to detect plant diseases and get treatment recommendations.
+                        </p>
+                    </div>
+
+                    <!-- AI Chatbot -->
+                    <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6 hover:shadow-md transition-shadow duration-200 cursor-pointer" onclick="showChatbot()">
+                        <div class="inline-flex items-center justify-center w-12 h-12 bg-blue-100 rounded-lg mb-4">
+                            <svg class="h-6 w-6 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3" id="chatbotTitle">
+                            AI Farming Assistant
+                        </h3>
+                        <p class="text-gray-600" id="chatbotDescription">
+                            Chat with our AI assistant in Hindi or English for personalized farming advice.
+                        </p>
+                    </div>
+
+                    <!-- Weather -->
+                    <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6 hover:shadow-md transition-shadow duration-200 cursor-pointer" onclick="showWeather()">
+                        <div class="inline-flex items-center justify-center w-12 h-12 bg-yellow-100 rounded-lg mb-4">
+                            <svg class="h-6 w-6 text-yellow-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3" id="weatherTitle">
+                            Weather Insights
+                        </h3>
+                        <p class="text-gray-600" id="weatherDescription">
+                            Get weather-based farming recommendations and seasonal advice.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Modals -->
+    <!-- Crop Recommendation Modal -->
+    <div id="cropModal" class="fixed inset-0 bg-gray-600 bg-opacity-50 hidden z-50">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div class="bg-white rounded-lg shadow-xl max-w-2xl w-full max-h-screen overflow-y-auto">
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-2xl font-bold text-gray-900" id="cropModalTitle">Crop Recommendation</h3>
+                        <button onclick="closeModal('cropModal')" class="text-gray-400 hover:text-gray-600">
+                            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                            </svg>
+                        </button>
+                    </div>
+                    
+                    <form id="cropForm" class="space-y-4">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Soil pH</label>
+                                <input type="number" step="0.1" min="0" max="14" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500" placeholder="6.5" id="ph">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Nitrogen (kg/hectare)</label>
+                                <input type="number" step="0.1" min="0" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500" placeholder="120" id="nitrogen">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Phosphorus (kg/hectare)</label>
+                                <input type="number" step="0.1" min="0" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500" placeholder="60" id="phosphorus">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Potassium (kg/hectare)</label>
+                                <input type="number" step="0.1" min="0" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500" placeholder="80" id="potassium">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Moisture (%)</label>
+                                <input type="number" step="0.1" min="0" max="100" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500" placeholder="65" id="moisture">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Temperature (°C)</label>
+                                <input type="number" step="0.1" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500" placeholder="28" id="temperature">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Rainfall (mm)</label>
+                            <input type="number" step="0.1" min="0" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500" placeholder="800" id="rainfall">
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200">
+                            Get Crop Recommendations
+                        </button>
+                    </form>
+                    
+                    <div id="cropResults" class="mt-6 hidden">
+                        <h4 class="text-lg font-semibold text-gray-900 mb-4">Recommendations:</h4>
+                        <div id="cropResultsContent"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chatbot Modal -->
+    <div id="chatbotModal" class="fixed inset-0 bg-gray-600 bg-opacity-50 hidden z-50">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div class="bg-white rounded-lg shadow-xl max-w-2xl w-full max-h-screen overflow-y-auto">
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-2xl font-bold text-gray-900" id="chatbotModalTitle">AI Farming Assistant</h3>
+                        <button onclick="closeModal('chatbotModal')" class="text-gray-400 hover:text-gray-600">
+                            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                            </svg>
+                        </button>
+                    </div>
+                    
+                    <div id="chatMessages" class="h-64 overflow-y-auto border border-gray-200 rounded-lg p-4 mb-4 bg-gray-50">
+                        <div class="text-center text-gray-500" id="chatWelcome">
+                            Ask me anything about farming! I can help with crop recommendations, disease detection, and farming advice.
+                        </div>
+                    </div>
+                    
+                    <div class="flex space-x-2">
+                        <input type="text" id="chatInput" placeholder="Type your message..." class="flex-1 px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500">
+                        <button onclick="sendMessage()" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg transition-colors duration-200">
+                            Send
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Weather Modal -->
+    <div id="weatherModal" class="fixed inset-0 bg-gray-600 bg-opacity-50 hidden z-50">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div class="bg-white rounded-lg shadow-xl max-w-2xl w-full max-h-screen overflow-y-auto">
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-2xl font-bold text-gray-900" id="weatherModalTitle">Weather Information</h3>
+                        <button onclick="closeModal('weatherModal')" class="text-gray-400 hover:text-gray-600">
+                            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                            </svg>
+                        </button>
+                    </div>
+                    
+                    <div id="weatherContent" class="space-y-4">
+                        <div class="text-center">
+                            <div class="animate-spin rounded-full h-8 w-8 border-b-2 border-green-600 mx-auto"></div>
+                            <p class="mt-2 text-gray-600">Loading weather data...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentLanguage = 'en';
+        const API_BASE = 'http://localhost:5000/api';
+
+        // Language translations
+        const translations = {
+            en: {
+                heroTitle: 'AgroAI – Smart Crop Recommender',
+                heroSubtitle: 'Empowering farmers with AI-driven agricultural insights',
+                heroDescription: 'Get personalized crop recommendations, disease detection, and farming advice powered by artificial intelligence.',
+                featuresTitle: 'Key Features',
+                featuresSubtitle: 'Discover advanced agricultural tools powered by artificial intelligence',
+                cropTitle: 'Smart Crop Recommendations',
+                cropDescription: 'Get AI-powered crop suggestions based on your soil conditions and weather data.',
+                diseaseTitle: 'Disease Detection',
+                diseaseDescription: 'Upload leaf images to detect plant diseases and get treatment recommendations.',
+                chatbotTitle: 'AI Farming Assistant',
+                chatbotDescription: 'Chat with our AI assistant in Hindi or English for personalized farming advice.',
+                weatherTitle: 'Weather Insights',
+                weatherDescription: 'Get weather-based farming recommendations and seasonal advice.'
+            },
+            hi: {
+                heroTitle: 'AgroAI – स्मार्ट फसल सुझावकर्ता',
+                heroSubtitle: 'किसानों को AI-संचालित कृषि अंतर्दृष्टि के साथ सशक्त बनाना',
+                heroDescription: 'कृत्रिम बुद्धिमत्ता द्वारा संचालित व्यक्तिगत फसल सिफारिशें, रोग पहचान और कृषि सलाह प्राप्त करें।',
+                featuresTitle: 'मुख्य विशेषताएं',
+                featuresSubtitle: 'कृत्रिम बुद्धिमत्ता द्वारा संचालित उन्नत कृषि उपकरणों की खोज करें',
+                cropTitle: 'स्मार्ट फसल सिफारिशें',
+                cropDescription: 'अपनी मिट्टी की स्थिति और मौसम डेटा के आधार पर AI-संचालित फसल सुझाव प्राप्त करें।',
+                diseaseTitle: 'रोग पहचान',
+                diseaseDescription: 'पौधों के रोगों का पता लगाने और उपचार सिफारिशें प्राप्त करने के लिए पत्ती की छवियां अपलोड करें।',
+                chatbotTitle: 'AI कृषि सहायक',
+                chatbotDescription: 'व्यक्तिगत कृषि सलाह के लिए हिंदी या अंग्रेजी में हमारे AI सहायक से चैट करें।',
+                weatherTitle: 'मौसम अंतर्दृष्टि',
+                weatherDescription: 'मौसम-आधारित कृषि सिफारिशें और मौसमी सलाह प्राप्त करें।'
+            }
+        };
+
+        // Language toggle functionality
+        document.getElementById('languageToggle').addEventListener('click', function() {
+            currentLanguage = currentLanguage === 'en' ? 'hi' : 'en';
+            updateLanguage();
+        });
+
+        function updateLanguage() {
+            const t = translations[currentLanguage];
+            document.getElementById('heroTitle').textContent = t.heroTitle;
+            document.getElementById('heroSubtitle').textContent = t.heroSubtitle;
+            document.getElementById('heroDescription').textContent = t.heroDescription;
+            document.getElementById('featuresTitle').textContent = t.featuresTitle;
+            document.getElementById('featuresSubtitle').textContent = t.featuresSubtitle;
+            document.getElementById('cropTitle').textContent = t.cropTitle;
+            document.getElementById('cropDescription').textContent = t.cropDescription;
+            document.getElementById('diseaseTitle').textContent = t.diseaseTitle;
+            document.getElementById('diseaseDescription').textContent = t.diseaseDescription;
+            document.getElementById('chatbotTitle').textContent = t.chatbotTitle;
+            document.getElementById('chatbotDescription').textContent = t.chatbotDescription;
+            document.getElementById('weatherTitle').textContent = t.weatherTitle;
+            document.getElementById('weatherDescription').textContent = t.weatherDescription;
+            
+            // Add Hindi font class
+            if (currentLanguage === 'hi') {
+                document.body.classList.add('hindi-text');
+            } else {
+                document.body.classList.remove('hindi-text');
+            }
+        }
+
+        // Modal functions
+        function showCropRecommendation() {
+            document.getElementById('cropModal').classList.remove('hidden');
+        }
+
+        function showDiseaseDetection() {
+            alert('Disease detection feature will be available soon!');
+        }
+
+        function showChatbot() {
+            document.getElementById('chatbotModal').classList.remove('hidden');
+        }
+
+        function showWeather() {
+            document.getElementById('weatherModal').classList.remove('hidden');
+            loadWeatherData();
+        }
+
+        function closeModal(modalId) {
+            document.getElementById(modalId).classList.add('hidden');
+        }
+
+        // Crop recommendation form
+        document.getElementById('cropForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const formData = {
+                ph: parseFloat(document.getElementById('ph').value),
+                nitrogen: parseFloat(document.getElementById('nitrogen').value),
+                phosphorus: parseFloat(document.getElementById('phosphorus').value),
+                potassium: parseFloat(document.getElementById('potassium').value),
+                moisture: parseFloat(document.getElementById('moisture').value),
+                temperature: parseFloat(document.getElementById('temperature').value),
+                rainfall: parseFloat(document.getElementById('rainfall').value)
+            };
+
+            try {
+                const response = await fetch(`${API_BASE}/recommendations/crops`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(formData)
+                });
+
+                const data = await response.json();
+                
+                if (response.ok) {
+                    displayCropResults(data.recommendations);
+                } else {
+                    alert('Error: ' + data.error);
+                }
+            } catch (error) {
+                alert('Error connecting to server: ' + error.message);
+            }
+        });
+
+        function displayCropResults(recommendations) {
+            const resultsDiv = document.getElementById('cropResults');
+            const contentDiv = document.getElementById('cropResultsContent');
+            
+            contentDiv.innerHTML = '';
+            
+            recommendations.forEach((rec, index) => {
+                const recDiv = document.createElement('div');
+                recDiv.className = 'border border-gray-200 rounded-lg p-4 mb-4';
+                recDiv.innerHTML = `
+                    <div class="flex justify-between items-start mb-2">
+                        <h5 class="text-lg font-semibold text-gray-900">${rec.crop_name}</h5>
+                        <span class="text-sm text-gray-600">#${index + 1} Choice</span>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4 mb-3">
+                        <div class="text-sm">
+                            <span class="font-medium">Confidence:</span> ${Math.round(rec.confidence_score * 100)}%
+                        </div>
+                        <div class="text-sm">
+                            <span class="font-medium">Expected Yield:</span> ${rec.expected_yield?.toLocaleString()} kg/ha
+                        </div>
+                        <div class="text-sm">
+                            <span class="font-medium">Market Price:</span> ₹${rec.market_price}/kg
+                        </div>
+                        <div class="text-sm">
+                            <span class="font-medium">Planting Season:</span> ${rec.planting_season}
+                        </div>
+                    </div>
+                    <div class="text-sm text-gray-600">
+                        <span class="font-medium">Irrigation Advice:</span> ${rec.irrigation_advice}
+                    </div>
+                `;
+                contentDiv.appendChild(recDiv);
+            });
+            
+            resultsDiv.classList.remove('hidden');
+        }
+
+        // Chatbot functionality
+        function sendMessage() {
+            const input = document.getElementById('chatInput');
+            const message = input.value.trim();
+            
+            if (!message) return;
+            
+            // Add user message to chat
+            addMessageToChat(message, 'user');
+            input.value = '';
+            
+            // Send to API
+            fetch(`${API_BASE}/chatbot/message`, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({
+                    message: message,
+                    language: currentLanguage
+                })
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.response) {
+                    addMessageToChat(data.response.content, 'assistant');
+                }
+            })
+            .catch(error => {
+                addMessageToChat('Sorry, I encountered an error. Please try again.', 'assistant');
+            });
+        }
+
+        function addMessageToChat(message, sender) {
+            const chatMessages = document.getElementById('chatMessages');
+            const welcomeDiv = document.getElementById('chatWelcome');
+            
+            if (welcomeDiv) {
+                welcomeDiv.remove();
+            }
+            
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `mb-4 ${sender === 'user' ? 'text-right' : 'text-left'}`;
+            
+            const bubbleDiv = document.createElement('div');
+            bubbleDiv.className = `inline-block max-w-xs lg:max-w-md px-4 py-2 rounded-lg ${
+                sender === 'user' 
+                    ? 'bg-green-600 text-white' 
+                    : 'bg-gray-200 text-gray-800'
+            }`;
+            bubbleDiv.textContent = message;
+            
+            messageDiv.appendChild(bubbleDiv);
+            chatMessages.appendChild(messageDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        // Weather functionality
+        async function loadWeatherData() {
+            try {
+                const response = await fetch(`${API_BASE}/weather/current`);
+                const data = await response.json();
+                
+                if (response.ok) {
+                    displayWeatherData(data.weather);
+                } else {
+                    document.getElementById('weatherContent').innerHTML = '<p class="text-red-600">Error loading weather data</p>';
+                }
+            } catch (error) {
+                document.getElementById('weatherContent').innerHTML = '<p class="text-red-600">Error connecting to weather service</p>';
+            }
+        }
+
+        function displayWeatherData(weather) {
+            document.getElementById('weatherContent').innerHTML = `
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="text-center p-4 bg-blue-50 rounded-lg">
+                        <div class="text-2xl font-bold text-blue-600">${weather.temperature}°C</div>
+                        <div class="text-sm text-gray-600">Temperature</div>
+                    </div>
+                    <div class="text-center p-4 bg-green-50 rounded-lg">
+                        <div class="text-2xl font-bold text-green-600">${weather.humidity}%</div>
+                        <div class="text-sm text-gray-600">Humidity</div>
+                    </div>
+                    <div class="text-center p-4 bg-yellow-50 rounded-lg">
+                        <div class="text-2xl font-bold text-yellow-600">${weather.rainfall}mm</div>
+                        <div class="text-sm text-gray-600">Rainfall</div>
+                    </div>
+                    <div class="text-center p-4 bg-gray-50 rounded-lg">
+                        <div class="text-2xl font-bold text-gray-600">${weather.wind_speed} km/h</div>
+                        <div class="text-sm text-gray-600">Wind Speed</div>
+                    </div>
+                </div>
+                <div class="mt-4 p-4 bg-gray-50 rounded-lg">
+                    <h4 class="font-semibold text-gray-900 mb-2">Current Conditions</h4>
+                    <p class="text-gray-600">${weather.description}</p>
+                </div>
+            `;
+        }
+
+        // Enter key for chat
+        document.getElementById('chatInput').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                sendMessage();
+            }
+        });
+
+        // Close modals when clicking outside
+        window.addEventListener('click', function(e) {
+            if (e.target.classList.contains('fixed')) {
+                e.target.classList.add('hidden');
+            }
+        });
+    </script>
+</body>
+</html>

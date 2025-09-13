@@ -1,0 +1,60 @@
+{
+  "articles": [
+    {
+      "id": "ragi_cultivation",
+      "title": "रागी की खेती - पूरी जानकारी",
+      "title_en": "Complete Guide to Ragi Cultivation",
+      "crop": "ragi",
+      "category": "cultivation",
+      "language": "hindi",
+      "content": "रागी एक पौष्टिक अनाज है जो झारखंड की जलवायु के लिए बहुत उपयुक्त है। यह कम पानी में भी अच्छी पैदावार देता है।\n\n**बुवाई का समय:** जून-जुलाई\n**बीज की मात्रा:** 8-10 किलो प्रति हेक्टेयर\n**खाद:** 40-60 किलो नाइट्रोजन, 20-30 किलो फॉस्फोरस\n**सिंचाई:** वर्षा आधारित, सूखे के समय हल्की सिंचाई\n\n**मुख्य रोग:** ब्लास्ट रोग, स्टेम बोरर\n**नियंत्रण:** रोगरोधी किस्मों का उपयोग, समय पर कीटनाशक छिड़काव",
+      "content_en": "Ragi is a nutritious grain that is very suitable for Jharkhand's climate. It gives good yield even with less water.\n\n**Sowing time:** June-July\n**Seed rate:** 8-10 kg per hectare\n**Fertilizer:** 40-60 kg nitrogen, 20-30 kg phosphorus\n**Irrigation:** Rainfed, light irrigation during dry spells\n\n**Main diseases:** Blast disease, Stem borer\n**Control:** Use disease-resistant varieties, timely pesticide spraying",
+      "tags": ["millet", "drought-resistant", "nutritious"],
+      "author": "AgroAI Team",
+      "created_at": "2024-01-15",
+      "updated_at": "2024-01-15"
+    },
+    {
+      "id": "disease_management",
+      "title": "फसल रोग प्रबंधन",
+      "title_en": "Crop Disease Management",
+      "crop": "general",
+      "category": "pest_management",
+      "language": "hindi",
+      "content": "फसलों में रोगों का समय पर पहचान और नियंत्रण बहुत जरूरी है।\n\n**मुख्य रोग:**\n1. ब्लास्ट रोग - पत्तियों पर भूरे धब्बे\n2. विल्ट रोग - पौधे सूख जाते हैं\n3. रस्ट रोग - पत्तियों पर नारंगी धब्बे\n\n**नियंत्रण के तरीके:**\n- रोगरोधी किस्मों का चयन\n- फसल चक्र अपनाना\n- समय पर कीटनाशक छिड़काव\n- खेत की सफाई रखना",
+      "content_en": "Timely identification and control of diseases in crops is very important.\n\n**Main diseases:**\n1. Blast disease - Brown spots on leaves\n2. Wilt disease - Plants dry up\n3. Rust disease - Orange spots on leaves\n\n**Control methods:**\n- Select disease-resistant varieties\n- Follow crop rotation\n- Timely pesticide spraying\n- Keep field clean",
+      "tags": ["disease", "management", "pesticide"],
+      "author": "AgroAI Team",
+      "created_at": "2024-01-15",
+      "updated_at": "2024-01-15"
+    },
+    {
+      "id": "soil_health",
+      "title": "मिट्टी की सेहत कैसे बनाएं",
+      "title_en": "How to Improve Soil Health",
+      "crop": "general",
+      "category": "soil_management",
+      "language": "hindi",
+      "content": "अच्छी मिट्टी अच्छी फसल की नींव है।\n\n**मिट्टी की जांच:**\n- pH मान 6.5-7.5 होना चाहिए\n- जैविक पदार्थ 2% से अधिक\n- सूक्ष्म पोषक तत्वों की उपलब्धता\n\n**मिट्टी सुधार के तरीके:**\n- गोबर की खाद का उपयोग\n- हरी खाद लगाना\n- फसल चक्र अपनाना\n- जैविक खेती करना",
+      "content_en": "Good soil is the foundation of good crops.\n\n**Soil testing:**\n- pH should be 6.5-7.5\n- Organic matter more than 2%\n- Availability of micronutrients\n\n**Soil improvement methods:**\n- Use of farmyard manure\n- Green manuring\n- Crop rotation\n- Organic farming",
+      "tags": ["soil", "organic", "fertilizer"],
+      "author": "AgroAI Team",
+      "created_at": "2024-01-15",
+      "updated_at": "2024-01-15"
+    },
+    {
+      "id": "market_tips",
+      "title": "बाजार में अच्छी कीमत कैसे पाएं",
+      "title_en": "How to Get Good Prices in Market",
+      "crop": "general",
+      "category": "marketing",
+      "language": "hindi",
+      "content": "अपनी फसल की अच्छी कीमत पाने के लिए कुछ बातों का ध्यान रखें।\n\n**कीमत बढ़ाने के तरीके:**\n- गुणवत्ता वाली फसल उगाएं\n- सही समय पर बाजार में ले जाएं\n- सीधे उपभोक्ता तक पहुंचें\n- सहकारी समिति में शामिल हों\n\n**बाजार की जानकारी:**\n- मंडी की कीमतें जानें\n- मौसमी मांग को समझें\n- भंडारण की सुविधा रखें",
+      "content_en": "To get good prices for your crops, keep some things in mind.\n\n**Ways to increase prices:**\n- Grow quality crops\n- Take to market at right time\n- Reach consumers directly\n- Join cooperative societies\n\n**Market information:**\n- Know mandi prices\n- Understand seasonal demand\n- Keep storage facilities",
+      "tags": ["marketing", "price", "quality"],
+      "author": "AgroAI Team",
+      "created_at": "2024-01-15",
+      "updated_at": "2024-01-15"
+    }
+  ]
+}

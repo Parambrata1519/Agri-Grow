@@ -1,0 +1,285 @@
+{
+  "soil_reports": [
+    {
+      "id": "soil_001",
+      "location": {"lat": 23.3441, "lng": 85.3096},
+      "farmer_name": "Rajesh Kumar",
+      "village": "Kanke",
+      "district": "Ranchi",
+      "test_date": "2025-09-01T10:00:00Z",
+      "soil_type": "Lateritic",
+      "ph_level": 6.2,
+      "organic_matter": 1.8,
+      "nutrients": {
+        "nitrogen": 120,
+        "phosphorus": 45,
+        "potassium": 180,
+        "calcium": 2800,
+        "magnesium": 450,
+        "sulfur": 25
+      },
+      "micronutrients": {
+        "zinc": 0.8,
+        "iron": 12.5,
+        "manganese": 8.2,
+        "copper": 1.2,
+        "boron": 0.6
+      },
+      "physical_properties": {
+        "sand": 45,
+        "silt": 35,
+        "clay": 20,
+        "bulk_density": 1.35,
+        "water_holding_capacity": 18
+      },
+      "recommendations": [
+        {
+          "category": "Fertilizer",
+          "recommendation": "Apply 40-20-20 NPK fertilizer at 100 kg/hectare",
+          "priority": "High",
+          "timing": "Before planting"
+        },
+        {
+          "category": "Organic Matter",
+          "recommendation": "Add 5-10 tons of compost per hectare",
+          "priority": "Medium",
+          "timing": "During land preparation"
+        },
+        {
+          "category": "pH Management",
+          "recommendation": "Apply lime at 500 kg/hectare to raise pH",
+          "priority": "Low",
+          "timing": "3-4 months before planting"
+        }
+      ],
+      "suitable_crops": ["ragi", "kodo_millet", "kutki", "mandua"],
+      "soil_health_score": 7.2,
+      "lab_name": "Jharkhand Soil Testing Laboratory",
+      "report_url": "/reports/soil_001.pdf"
+    },
+    {
+      "id": "soil_002",
+      "location": {"lat": 24.0167, "lng": 85.5333},
+      "farmer_name": "Sunita Devi",
+      "village": "Hazaribagh",
+      "district": "Hazaribagh",
+      "test_date": "2025-08-15T14:30:00Z",
+      "soil_type": "Alluvial",
+      "ph_level": 7.1,
+      "organic_matter": 2.5,
+      "nutrients": {
+        "nitrogen": 150,
+        "phosphorus": 65,
+        "potassium": 220,
+        "calcium": 3200,
+        "magnesium": 520,
+        "sulfur": 35
+      },
+      "micronutrients": {
+        "zinc": 1.2,
+        "iron": 15.8,
+        "manganese": 10.5,
+        "copper": 1.8,
+        "boron": 0.9
+      },
+      "physical_properties": {
+        "sand": 40,
+        "silt": 40,
+        "clay": 20,
+        "bulk_density": 1.25,
+        "water_holding_capacity": 22
+      },
+      "recommendations": [
+        {
+          "category": "Fertilizer",
+          "recommendation": "Apply 120-60-60 NPK fertilizer at 200 kg/hectare",
+          "priority": "High",
+          "timing": "Before planting"
+        },
+        {
+          "category": "Organic Matter",
+          "recommendation": "Add 3-5 tons of compost per hectare",
+          "priority": "Medium",
+          "timing": "During land preparation"
+        },
+        {
+          "category": "Micronutrients",
+          "recommendation": "Apply zinc sulfate at 25 kg/hectare",
+          "priority": "Medium",
+          "timing": "At planting"
+        }
+      ],
+      "suitable_crops": ["paddy_local", "maize", "arbi", "mango_local"],
+      "soil_health_score": 8.5,
+      "lab_name": "Hazaribagh Agricultural Research Station",
+      "report_url": "/reports/soil_002.pdf"
+    },
+    {
+      "id": "soil_003",
+      "location": {"lat": 23.7956, "lng": 86.4304},
+      "farmer_name": "Amit Singh",
+      "village": "Dhanbad",
+      "district": "Dhanbad",
+      "test_date": "2025-08-20T09:15:00Z",
+      "soil_type": "Sandy",
+      "ph_level": 6.8,
+      "organic_matter": 1.2,
+      "nutrients": {
+        "nitrogen": 85,
+        "phosphorus": 30,
+        "potassium": 120,
+        "calcium": 1800,
+        "magnesium": 280,
+        "sulfur": 18
+      },
+      "micronutrients": {
+        "zinc": 0.5,
+        "iron": 8.5,
+        "manganese": 5.2,
+        "copper": 0.8,
+        "boron": 0.3
+      },
+      "physical_properties": {
+        "sand": 65,
+        "silt": 25,
+        "clay": 10,
+        "bulk_density": 1.45,
+        "water_holding_capacity": 12
+      },
+      "recommendations": [
+        {
+          "category": "Fertilizer",
+          "recommendation": "Apply 20-40-20 NPK fertilizer at 80 kg/hectare",
+          "priority": "High",
+          "timing": "Before planting"
+        },
+        {
+          "category": "Organic Matter",
+          "recommendation": "Add 8-12 tons of compost per hectare",
+          "priority": "High",
+          "timing": "During land preparation"
+        },
+        {
+          "category": "Water Management",
+          "recommendation": "Implement drip irrigation for efficient water use",
+          "priority": "High",
+          "timing": "Throughout growing season"
+        },
+        {
+          "category": "Micronutrients",
+          "recommendation": "Apply zinc sulfate at 30 kg/hectare and boron at 5 kg/hectare",
+          "priority": "Medium",
+          "timing": "At planting"
+        }
+      ],
+      "suitable_crops": ["niger", "horse_gram", "arhar"],
+      "soil_health_score": 5.8,
+      "lab_name": "Dhanbad Soil Testing Center",
+      "report_url": "/reports/soil_003.pdf"
+    },
+    {
+      "id": "soil_004",
+      "location": {"lat": 22.8046, "lng": 86.2029},
+      "farmer_name": "Priya Kumari",
+      "village": "Jamshedpur",
+      "district": "East Singhbhum",
+      "test_date": "2025-09-05T11:45:00Z",
+      "soil_type": "Forest",
+      "ph_level": 6.5,
+      "organic_matter": 3.2,
+      "nutrients": {
+        "nitrogen": 180,
+        "phosphorus": 55,
+        "potassium": 250,
+        "calcium": 2800,
+        "magnesium": 480,
+        "sulfur": 28
+      },
+      "micronutrients": {
+        "zinc": 1.5,
+        "iron": 18.5,
+        "manganese": 12.8,
+        "copper": 2.2,
+        "boron": 1.1
+      },
+      "physical_properties": {
+        "sand": 35,
+        "silt": 45,
+        "clay": 20,
+        "bulk_density": 1.15,
+        "water_holding_capacity": 25
+      },
+      "recommendations": [
+        {
+          "category": "Fertilizer",
+          "recommendation": "Apply 100-50-100 NPK fertilizer at 200 kg/hectare",
+          "priority": "High",
+          "timing": "Before planting"
+        },
+        {
+          "category": "Organic Matter",
+          "recommendation": "Maintain current organic matter levels with green manure",
+          "priority": "Low",
+          "timing": "Between crops"
+        },
+        {
+          "category": "Micronutrients",
+          "recommendation": "Apply micronutrient mix at 10 kg/hectare",
+          "priority": "Low",
+          "timing": "At planting"
+        }
+      ],
+      "suitable_crops": ["mahua", "lac", "litchi"],
+      "soil_health_score": 9.2,
+      "lab_name": "Jamshedpur Agricultural University",
+      "report_url": "/reports/soil_004.pdf"
+    }
+  ],
+  "soil_health_categories": {
+    "excellent": {
+      "score_range": [8.5, 10.0],
+      "description": "Soil is in excellent condition with high fertility and good structure",
+      "color": "#4CAF50"
+    },
+    "good": {
+      "score_range": [7.0, 8.4],
+      "description": "Soil is in good condition with adequate fertility",
+      "color": "#8BC34A"
+    },
+    "fair": {
+      "score_range": [5.5, 6.9],
+      "description": "Soil needs some improvement in fertility or structure",
+      "color": "#FFC107"
+    },
+    "poor": {
+      "score_range": [4.0, 5.4],
+      "description": "Soil needs significant improvement",
+      "color": "#FF9800"
+    },
+    "very_poor": {
+      "score_range": [0.0, 3.9],
+      "description": "Soil is in very poor condition and needs major rehabilitation",
+      "color": "#F44336"
+    }
+  },
+  "recommendation_templates": {
+    "fertilizer": {
+      "low_nitrogen": "Apply nitrogen-rich fertilizer at {amount} kg/hectare",
+      "low_phosphorus": "Apply phosphorus-rich fertilizer at {amount} kg/hectare",
+      "low_potassium": "Apply potassium-rich fertilizer at {amount} kg/hectare"
+    },
+    "organic_matter": {
+      "low_om": "Add {amount} tons of compost per hectare to improve organic matter",
+      "very_low_om": "Add {amount} tons of compost per hectare and consider green manure"
+    },
+    "ph_management": {
+      "acidic": "Apply lime at {amount} kg/hectare to raise pH",
+      "alkaline": "Apply sulfur at {amount} kg/hectare to lower pH"
+    },
+    "micronutrients": {
+      "zinc_deficiency": "Apply zinc sulfate at {amount} kg/hectare",
+      "iron_deficiency": "Apply iron chelate at {amount} kg/hectare",
+      "boron_deficiency": "Apply borax at {amount} kg/hectare"
+    }
+  }
+}

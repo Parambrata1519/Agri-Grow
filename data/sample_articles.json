@@ -1,0 +1,359 @@
+{
+  "articles": [
+    {
+      "id": "article_001",
+      "title": "रागी की खेती: झारखंड के किसानों के लिए पूर्ण गाइड",
+      "title_en": "Ragi Cultivation: Complete Guide for Jharkhand Farmers",
+      "crop_id": "ragi",
+      "category": "cultivation",
+      "language": "hi",
+      "author": "डॉ. राजेश कुमार",
+      "author_en": "Dr. Rajesh Kumar",
+      "publish_date": "2025-09-01T10:00:00Z",
+      "read_time": "8 minutes",
+      "difficulty": "beginner",
+      "tags": ["रागी", "खेती", "झारखंड", "मिलेट"],
+      "content": {
+        "introduction": "रागी एक पौष्टिक अनाज है जो झारखंड की जलवायु के लिए बहुत उपयुक्त है। यह कम पानी में भी अच्छी पैदावार देता है।",
+        "sections": [
+          {
+            "heading": "भूमि की तैयारी",
+            "content": "रागी के लिए अच्छी जल निकासी वाली भूमि चुनें। मिट्टी का pH 5.5-7.0 के बीच होना चाहिए। खेत की जुताई करके मिट्टी को भुरभुरा बनाएं।"
+          },
+          {
+            "heading": "बीज की मात्रा और बुवाई",
+            "content": "प्रति हेक्टेयर 25-30 किलो बीज का प्रयोग करें। बुवाई जून-जुलाई में करें। बीजों को 2-3 सेमी गहराई में बोएं।"
+          },
+          {
+            "heading": "खाद और उर्वरक",
+            "content": "प्रति हेक्टेयर 40-20-20 NPK का प्रयोग करें। जैविक खाद भी डालें। नाइट्रोजन की आधी मात्रा बुवाई के समय और बाकी 30-35 दिन बाद दें।"
+          },
+          {
+            "heading": "सिंचाई",
+            "content": "रागी को कम पानी की आवश्यकता होती है। 2-3 सिंचाई पर्याप्त है - बुवाई के 25-30 दिन बाद और फूल आने के समय।"
+          },
+          {
+            "heading": "कीट और रोग नियंत्रण",
+            "content": "तना छेदक कीट के लिए नीम का तेल या जैविक कीटनाशक का प्रयोग करें। ब्लास्ट रोग के लिए बोर्डो मिश्रण का छिड़काव करें।"
+          },
+          {
+            "heading": "कटाई और भंडारण",
+            "content": "जब बालियां पीली हो जाएं तो कटाई करें। धूप में सुखाकर भंडारण करें। नमी से बचाएं।"
+          }
+        ],
+        "yield_expectation": "प्रति हेक्टेयर 1200-2000 किलो",
+        "profit_estimate": "₹30,000-50,000 प्रति हेक्टेयर",
+        "market_price": "₹25-35 प्रति किलो"
+      },
+      "images": [
+        "/images/ragi_cultivation_1.jpg",
+        "/images/ragi_cultivation_2.jpg"
+      ],
+      "related_articles": ["article_002", "article_003"],
+      "views": 1250,
+      "likes": 89,
+      "rating": 4.5
+    },
+    {
+      "id": "article_002",
+      "title": "रागी में लगने वाले रोग और उनका उपचार",
+      "title_en": "Diseases in Ragi and Their Treatment",
+      "crop_id": "ragi",
+      "category": "disease_management",
+      "language": "hi",
+      "author": "डॉ. सुनीता देवी",
+      "author_en": "Dr. Sunita Devi",
+      "publish_date": "2025-09-05T14:30:00Z",
+      "read_time": "6 minutes",
+      "difficulty": "intermediate",
+      "tags": ["रागी", "रोग", "उपचार", "कीटनाशक"],
+      "content": {
+        "introduction": "रागी में कई तरह के रोग लग सकते हैं। समय पर पहचान और उपचार से नुकसान कम किया जा सकता है।",
+        "sections": [
+          {
+            "heading": "ब्लास्ट रोग",
+            "content": "यह सबसे खतरनाक रोग है। पत्तों पर भूरे धब्बे दिखते हैं। बोर्डो मिश्रण (1%) का छिड़काव करें।"
+          },
+          {
+            "heading": "पत्ती धब्बा रोग",
+            "content": "पत्तों पर छोटे-छोटे धब्बे दिखते हैं। मैंकोजेब (0.2%) का छिड़काव करें।"
+          },
+          {
+            "heading": "जड़ सड़न",
+            "content": "पौधे मुरझा जाते हैं। जल निकासी सुधारें और ट्राइकोडर्मा का प्रयोग करें।"
+          }
+        ],
+        "prevention_tips": [
+          "स्वच्छ बीज का प्रयोग करें",
+          "फसल चक्र अपनाएं",
+          "खेत में जल निकासी सुधारें",
+          "समय पर खरपतवार निकालें"
+        ]
+      },
+      "images": [
+        "/images/ragi_diseases_1.jpg",
+        "/images/ragi_diseases_2.jpg"
+      ],
+      "related_articles": ["article_001", "article_004"],
+      "views": 890,
+      "likes": 67,
+      "rating": 4.3
+    },
+    {
+      "id": "article_003",
+      "title": "कोदो मिलेट की खेती: सूखा प्रतिरोधी फसल",
+      "title_en": "Kodo Millet Cultivation: Drought Resistant Crop",
+      "crop_id": "kodo_millet",
+      "category": "cultivation",
+      "language": "hi",
+      "author": "डॉ. अमित सिंह",
+      "author_en": "Dr. Amit Singh",
+      "publish_date": "2025-09-08T09:15:00Z",
+      "read_time": "7 minutes",
+      "difficulty": "beginner",
+      "tags": ["कोदो", "मिलेट", "सूखा", "खेती"],
+      "content": {
+        "introduction": "कोदो मिलेट सूखे क्षेत्रों के लिए आदर्श फसल है। यह कम पानी में भी अच्छी पैदावार देता है।",
+        "sections": [
+          {
+            "heading": "भूमि की आवश्यकता",
+            "content": "कोदो के लिए कम उपजाऊ भूमि भी उपयुक्त है। मिट्टी का pH 5.0-7.5 होना चाहिए।"
+          },
+          {
+            "heading": "बुवाई का समय",
+            "content": "जून-जुलाई में बुवाई करें। प्रति हेक्टेयर 15-20 किलो बीज का प्रयोग करें।"
+          },
+          {
+            "heading": "खाद प्रबंधन",
+            "content": "प्रति हेक्टेयर 30-15-15 NPK का प्रयोग करें। जैविक खाद भी डालें।"
+          },
+          {
+            "heading": "सिंचाई",
+            "content": "कोदो को बहुत कम पानी की आवश्यकता होती है। वर्षा पर निर्भर रह सकता है।"
+          }
+        ],
+        "yield_expectation": "प्रति हेक्टेयर 800-1500 किलो",
+        "profit_estimate": "₹20,000-40,000 प्रति हेक्टेयर",
+        "market_price": "₹20-30 प्रति किलो"
+      },
+      "images": [
+        "/images/kodo_cultivation_1.jpg",
+        "/images/kodo_cultivation_2.jpg"
+      ],
+      "related_articles": ["article_001", "article_005"],
+      "views": 756,
+      "likes": 54,
+      "rating": 4.2
+    },
+    {
+      "id": "article_004",
+      "title": "अरहर की खेती: दाल की फसल का पूर्ण गाइड",
+      "title_en": "Arhar Cultivation: Complete Guide for Pulse Crop",
+      "crop_id": "arhar",
+      "category": "cultivation",
+      "language": "hi",
+      "author": "डॉ. प्रिया कुमारी",
+      "author_en": "Dr. Priya Kumari",
+      "publish_date": "2025-09-10T11:45:00Z",
+      "read_time": "10 minutes",
+      "difficulty": "intermediate",
+      "tags": ["अरहर", "दाल", "तूर", "खेती"],
+      "content": {
+        "introduction": "अरहर एक महत्वपूर्ण दाल की फसल है जो मिट्टी की उर्वरता भी बढ़ाती है।",
+        "sections": [
+          {
+            "heading": "भूमि की तैयारी",
+            "content": "अच्छी जल निकासी वाली भूमि चुनें। मिट्टी का pH 6.0-8.5 होना चाहिए।"
+          },
+          {
+            "heading": "बुवाई का समय",
+            "content": "जून-जुलाई में बुवाई करें। प्रति हेक्टेयर 15-20 किलो बीज का प्रयोग करें।"
+          },
+          {
+            "heading": "खाद और उर्वरक",
+            "content": "प्रति हेक्टेयर 20-50-20 NPK का प्रयोग करें। फॉस्फोरस की अधिक आवश्यकता होती है।"
+          },
+          {
+            "heading": "सिंचाई",
+            "content": "2-3 सिंचाई पर्याप्त है। फूल आने और फली बनने के समय सिंचाई जरूरी है।"
+          },
+          {
+            "heading": "कीट नियंत्रण",
+            "content": "पॉड बोरर के लिए नीम का तेल या जैविक कीटनाशक का प्रयोग करें।"
+          }
+        ],
+        "yield_expectation": "प्रति हेक्टेयर 800-1500 किलो",
+        "profit_estimate": "₹50,000-90,000 प्रति हेक्टेयर",
+        "market_price": "₹60-90 प्रति किलो"
+      },
+      "images": [
+        "/images/arhar_cultivation_1.jpg",
+        "/images/arhar_cultivation_2.jpg"
+      ],
+      "related_articles": ["article_001", "article_006"],
+      "views": 1120,
+      "likes": 78,
+      "rating": 4.4
+    },
+    {
+      "id": "article_005",
+      "title": "लीची की खेती: झारखंड के बागवानी किसानों के लिए",
+      "title_en": "Litchi Cultivation: For Jharkhand Horticulture Farmers",
+      "crop_id": "litchi",
+      "category": "horticulture",
+      "language": "hi",
+      "author": "डॉ. विजय कुमार",
+      "author_en": "Dr. Vijay Kumar",
+      "publish_date": "2025-09-12T16:20:00Z",
+      "read_time": "12 minutes",
+      "difficulty": "advanced",
+      "tags": ["लीची", "बागवानी", "फल", "झारखंड"],
+      "content": {
+        "introduction": "लीची झारखंड की एक महत्वपूर्ण फल फसल है। रांची और हजारीबाग क्षेत्र में इसकी खेती अच्छी होती है।",
+        "sections": [
+          {
+            "heading": "भूमि और जलवायु",
+            "content": "लीची के लिए अच्छी जल निकासी वाली भूमि चाहिए। तापमान 20-35°C और आर्द्रता 70-80% होनी चाहिए।"
+          },
+          {
+            "heading": "पौधे लगाना",
+            "content": "पौधों के बीच 8-10 मीटर की दूरी रखें। गड्ढे 1x1x1 मीटर के बनाएं।"
+          },
+          {
+            "heading": "खाद और उर्वरक",
+            "content": "प्रति पौधा 100-50-100 NPK का प्रयोग करें। जैविक खाद भी डालें।"
+          },
+          {
+            "heading": "सिंचाई",
+            "content": "नियमित सिंचाई करें। फल लगने के समय पानी की कमी न होने दें।"
+          },
+          {
+            "heading": "कटाई-छंटाई",
+            "content": "सूखी और रोगग्रस्त शाखाओं को काटें। पौधे को सही आकार दें।"
+          },
+          {
+            "heading": "कीट और रोग नियंत्रण",
+            "content": "फल मक्खी के लिए फेरोमोन ट्रैप का प्रयोग करें। एन्थ्रेक्नोज रोग के लिए कॉपर ऑक्सीक्लोराइड का छिड़काव करें।"
+          }
+        ],
+        "yield_expectation": "प्रति पौधा 50-100 किलो",
+        "profit_estimate": "₹1,00,000-2,00,000 प्रति हेक्टेयर",
+        "market_price": "₹80-150 प्रति किलो"
+      },
+      "images": [
+        "/images/litchi_cultivation_1.jpg",
+        "/images/litchi_cultivation_2.jpg"
+      ],
+      "related_articles": ["article_007", "article_008"],
+      "views": 980,
+      "likes": 72,
+      "rating": 4.6
+    },
+    {
+      "id": "article_006",
+      "title": "महुआ की खेती: वन आधारित फसल",
+      "title_en": "Mahua Cultivation: Forest-based Crop",
+      "crop_id": "mahua",
+      "category": "forest_crop",
+      "language": "hi",
+      "author": "डॉ. संजय कुमार",
+      "author_en": "Dr. Sanjay Kumar",
+      "publish_date": "2025-09-15T13:10:00Z",
+      "read_time": "9 minutes",
+      "difficulty": "intermediate",
+      "tags": ["महुआ", "वन", "फूल", "आदिवासी"],
+      "content": {
+        "introduction": "महुआ एक वन आधारित फसल है जो आदिवासी क्षेत्रों में महत्वपूर्ण है। इसके फूलों से शराब और तेल बनता है।",
+        "sections": [
+          {
+            "heading": "पौधे लगाना",
+            "content": "महुआ के पौधे वन क्षेत्रों में लगाएं। पौधों के बीच 10-12 मीटर की दूरी रखें।"
+          },
+          {
+            "heading": "खाद और उर्वरक",
+            "content": "प्रति पौधा 10-10-10 NPK का प्रयोग करें। जैविक खाद भी डालें।"
+          },
+          {
+            "heading": "फूलों की कटाई",
+            "content": "मार्च-मई में फूल आते हैं। सुबह-सुबह फूलों को इकट्ठा करें।"
+          },
+          {
+            "heading": "भंडारण",
+            "content": "फूलों को सुखाकर भंडारित करें। नमी से बचाएं।"
+          }
+        ],
+        "yield_expectation": "प्रति पौधा 20-50 किलो फूल",
+        "profit_estimate": "₹30,000-60,000 प्रति हेक्टेयर",
+        "market_price": "₹40-80 प्रति किलो"
+      },
+      "images": [
+        "/images/mahua_cultivation_1.jpg",
+        "/images/mahua_cultivation_2.jpg"
+      ],
+      "related_articles": ["article_009", "article_010"],
+      "views": 650,
+      "likes": 45,
+      "rating": 4.1
+    }
+  ],
+  "categories": [
+    {
+      "id": "cultivation",
+      "name": "खेती",
+      "name_en": "Cultivation",
+      "description": "फसल उगाने की विधियां और तकनीकें"
+    },
+    {
+      "id": "disease_management",
+      "name": "रोग प्रबंधन",
+      "name_en": "Disease Management",
+      "description": "फसल रोगों की पहचान और उपचार"
+    },
+    {
+      "id": "pest_control",
+      "name": "कीट नियंत्रण",
+      "name_en": "Pest Control",
+      "description": "कीटों से फसल की सुरक्षा"
+    },
+    {
+      "id": "horticulture",
+      "name": "बागवानी",
+      "name_en": "Horticulture",
+      "description": "फल और सब्जी की खेती"
+    },
+    {
+      "id": "forest_crop",
+      "name": "वन फसल",
+      "name_en": "Forest Crop",
+      "description": "वन आधारित फसलें"
+    },
+    {
+      "id": "market_tips",
+      "name": "बाजार सुझाव",
+      "name_en": "Market Tips",
+      "description": "फसल बेचने के तरीके और बाजार की जानकारी"
+    }
+  ],
+  "languages": [
+    {
+      "code": "hi",
+      "name": "हिंदी",
+      "name_en": "Hindi"
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "name_en": "English"
+    },
+    {
+      "code": "sa",
+      "name": "संथाली",
+      "name_en": "Santhali"
+    },
+    {
+      "code": "ho",
+      "name": "हो",
+      "name_en": "Ho"
+    }
+  ]
+}

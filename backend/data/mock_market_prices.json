@@ -1,0 +1,101 @@
+{
+  "market_prices": {
+    "ragi": {
+      "current_price": 3000,
+      "price_trend": "increasing",
+      "historical_prices": [
+        {"date": "2024-01-01", "price": 2800},
+        {"date": "2024-01-15", "price": 2900},
+        {"date": "2024-02-01", "price": 3000},
+        {"date": "2024-02-15", "price": 3100},
+        {"date": "2024-03-01", "price": 3000}
+      ],
+      "mandi": "Ranchi",
+      "unit": "Rs/quintal"
+    },
+    "kodo_millet": {
+      "current_price": 2500,
+      "price_trend": "stable",
+      "historical_prices": [
+        {"date": "2024-01-01", "price": 2400},
+        {"date": "2024-01-15", "price": 2500},
+        {"date": "2024-02-01", "price": 2500},
+        {"date": "2024-02-15", "price": 2500},
+        {"date": "2024-03-01", "price": 2500}
+      ],
+      "mandi": "Hazaribagh",
+      "unit": "Rs/quintal"
+    },
+    "arhar": {
+      "current_price": 6500,
+      "price_trend": "increasing",
+      "historical_prices": [
+        {"date": "2024-01-01", "price": 6000},
+        {"date": "2024-01-15", "price": 6200},
+        {"date": "2024-02-01", "price": 6400},
+        {"date": "2024-02-15", "price": 6500},
+        {"date": "2024-03-01", "price": 6500}
+      ],
+      "mandi": "Dhanbad",
+      "unit": "Rs/quintal"
+    },
+    "litchi": {
+      "current_price": 120,
+      "price_trend": "seasonal",
+      "historical_prices": [
+        {"date": "2024-01-01", "price": 150},
+        {"date": "2024-01-15", "price": 140},
+        {"date": "2024-02-01", "price": 130},
+        {"date": "2024-02-15", "price": 125},
+        {"date": "2024-03-01", "price": 120}
+      ],
+      "mandi": "Ranchi",
+      "unit": "Rs/kg"
+    },
+    "mango": {
+      "current_price": 50,
+      "price_trend": "stable",
+      "historical_prices": [
+        {"date": "2024-01-01", "price": 60},
+        {"date": "2024-01-15", "price": 55},
+        {"date": "2024-02-01", "price": 50},
+        {"date": "2024-02-15", "price": 50},
+        {"date": "2024-03-01", "price": 50}
+      ],
+      "mandi": "Jamshedpur",
+      "unit": "Rs/kg"
+    },
+    "paddy": {
+      "current_price": 2200,
+      "price_trend": "stable",
+      "historical_prices": [
+        {"date": "2024-01-01", "price": 2100},
+        {"date": "2024-01-15", "price": 2150},
+        {"date": "2024-02-01", "price": 2200},
+        {"date": "2024-02-15", "price": 2200},
+        {"date": "2024-03-01", "price": 2200}
+      ],
+      "mandi": "Bokaro",
+      "unit": "Rs/quintal"
+    },
+    "maize": {
+      "current_price": 2000,
+      "price_trend": "increasing",
+      "historical_prices": [
+        {"date": "2024-01-01", "price": 1800},
+        {"date": "2024-01-15", "price": 1900},
+        {"date": "2024-02-01", "price": 1950},
+        {"date": "2024-02-15", "price": 2000},
+        {"date": "2024-03-01", "price": 2000}
+      ],
+      "mandi": "Deoghar",
+      "unit": "Rs/quintal"
+    }
+  },
+  "market_trends": {
+    "overall": "stable",
+    "seasonal_factors": "Kharif season approaching",
+    "demand_forecast": "High demand for millets and pulses",
+    "supply_forecast": "Good supply expected from current season"
+  }
+}

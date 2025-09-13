@@ -1,0 +1,270 @@
+{
+  "crops": [
+    {
+      "id": "ragi",
+      "name": "Ragi (Finger millet)",
+      "local_name": "रागी",
+      "season": "Kharif/Rainfed",
+      "soil_type": "lateritic/acidic soils",
+      "drought_tolerant": true,
+      "yield_range": "15-25 quintals/ha",
+      "price_range": "2500-3500 Rs/quintal",
+      "fertilizer_plan": {
+        "nitrogen": "40-60 kg/ha",
+        "phosphorus": "20-30 kg/ha",
+        "potassium": "20-30 kg/ha",
+        "organic": "5-10 tonnes FYM/ha"
+      },
+      "irrigation": "Rainfed, minimal irrigation during dry spells",
+      "pest_management": "Stem borer, blast disease control",
+      "market_tips": "High demand in urban areas for health foods"
+    },
+    {
+      "id": "kodo_millet",
+      "name": "Kodo millet",
+      "local_name": "कोदो",
+      "season": "Kharif",
+      "soil_type": "upland, poor soil",
+      "drought_tolerant": true,
+      "yield_range": "12-20 quintals/ha",
+      "price_range": "2000-3000 Rs/quintal",
+      "fertilizer_plan": {
+        "nitrogen": "30-50 kg/ha",
+        "phosphorus": "15-25 kg/ha",
+        "potassium": "15-25 kg/ha",
+        "organic": "3-5 tonnes FYM/ha"
+      },
+      "irrigation": "Rainfed, drought resistant",
+      "pest_management": "Rust disease, grain smut control",
+      "market_tips": "Growing demand for millet-based products"
+    },
+    {
+      "id": "kutki",
+      "name": "Kutki (Little millet)",
+      "local_name": "कुटकी",
+      "season": "Kharif",
+      "soil_type": "upland",
+      "drought_tolerant": true,
+      "yield_range": "10-18 quintals/ha",
+      "price_range": "1800-2800 Rs/quintal",
+      "fertilizer_plan": {
+        "nitrogen": "25-40 kg/ha",
+        "phosphorus": "12-20 kg/ha",
+        "potassium": "12-20 kg/ha",
+        "organic": "2-4 tonnes FYM/ha"
+      },
+      "irrigation": "Rainfed",
+      "pest_management": "Downy mildew, leaf spot control",
+      "market_tips": "Popular in tribal areas, good for intercropping"
+    },
+    {
+      "id": "mandua",
+      "name": "Mandua / Marua",
+      "local_name": "मंडुआ",
+      "season": "Kharif",
+      "soil_type": "tribal uplands",
+      "drought_tolerant": true,
+      "yield_range": "8-15 quintals/ha",
+      "price_range": "1500-2500 Rs/quintal",
+      "fertilizer_plan": {
+        "nitrogen": "20-35 kg/ha",
+        "phosphorus": "10-18 kg/ha",
+        "potassium": "10-18 kg/ha",
+        "organic": "2-3 tonnes FYM/ha"
+      },
+      "irrigation": "Rainfed, minimal water requirement",
+      "pest_management": "Earhead bug, smut disease control",
+      "market_tips": "Traditional crop, good for organic farming"
+    },
+    {
+      "id": "horse_gram",
+      "name": "Horse gram (Kulthi)",
+      "local_name": "कुलथी",
+      "season": "Kharif/Rabi",
+      "soil_type": "drought-tolerant pulse",
+      "drought_tolerant": true,
+      "yield_range": "6-12 quintals/ha",
+      "price_range": "4000-6000 Rs/quintal",
+      "fertilizer_plan": {
+        "nitrogen": "15-25 kg/ha",
+        "phosphorus": "30-40 kg/ha",
+        "potassium": "20-30 kg/ha",
+        "organic": "2-3 tonnes FYM/ha"
+      },
+      "irrigation": "Rainfed, drought resistant",
+      "pest_management": "Pod borer, wilt disease control",
+      "market_tips": "High protein content, good for soil nitrogen fixation"
+    },
+    {
+      "id": "arhar",
+      "name": "Arhar (Pigeon pea / Tur)",
+      "local_name": "अरहर",
+      "season": "Kharif",
+      "soil_type": "semi-arid, intercropping",
+      "drought_tolerant": true,
+      "yield_range": "8-15 quintals/ha",
+      "price_range": "5000-8000 Rs/quintal",
+      "fertilizer_plan": {
+        "nitrogen": "20-30 kg/ha",
+        "phosphorus": "40-60 kg/ha",
+        "potassium": "20-30 kg/ha",
+        "organic": "3-5 tonnes FYM/ha"
+      },
+      "irrigation": "Rainfed with supplemental irrigation",
+      "pest_management": "Pod borer, wilt, sterility mosaic control",
+      "market_tips": "High market value, good for intercropping with cereals"
+    },
+    {
+      "id": "niger",
+      "name": "Niger / Ramtil",
+      "local_name": "रामतिल",
+      "season": "Kharif",
+      "soil_type": "upland sandy soils",
+      "drought_tolerant": true,
+      "yield_range": "3-6 quintals/ha",
+      "price_range": "8000-12000 Rs/quintal",
+      "fertilizer_plan": {
+        "nitrogen": "15-25 kg/ha",
+        "phosphorus": "20-30 kg/ha",
+        "potassium": "15-25 kg/ha",
+        "organic": "2-3 tonnes FYM/ha"
+      },
+      "irrigation": "Rainfed",
+      "pest_management": "Capsule borer, wilt disease control",
+      "market_tips": "High-value oilseed, good for marginal lands"
+    },
+    {
+      "id": "mahua",
+      "name": "Mahua",
+      "local_name": "महुआ",
+      "season": "Perennial",
+      "soil_type": "forest/tribal areas",
+      "drought_tolerant": true,
+      "yield_range": "50-100 kg/tree/year",
+      "price_range": "200-400 Rs/kg",
+      "fertilizer_plan": {
+        "nitrogen": "200-300 g/tree",
+        "phosphorus": "100-150 g/tree",
+        "potassium": "100-150 g/tree",
+        "organic": "10-20 kg FYM/tree"
+      },
+      "irrigation": "Rainfed, drought resistant",
+      "pest_management": "Fruit borer, leaf spot control",
+      "market_tips": "Non-timber forest produce, high value for tribal communities"
+    },
+    {
+      "id": "lac",
+      "name": "Lac cultivation",
+      "local_name": "लाख",
+      "season": "Year-round",
+      "soil_type": "forest-based crop",
+      "drought_tolerant": false,
+      "yield_range": "2-5 kg/tree/year",
+      "price_range": "300-600 Rs/kg",
+      "fertilizer_plan": {
+        "nitrogen": "100-200 g/tree",
+        "phosphorus": "50-100 g/tree",
+        "potassium": "50-100 g/tree",
+        "organic": "5-10 kg FYM/tree"
+      },
+      "irrigation": "Regular watering during dry season",
+      "pest_management": "Lac insect management, host tree care",
+      "market_tips": "High-value forest produce, requires specific host trees (Palash/Ber/Kusum)"
+    },
+    {
+      "id": "litchi",
+      "name": "Litchi",
+      "local_name": "लीची",
+      "season": "Perennial",
+      "soil_type": "Ranchi/Hazaribagh pockets",
+      "drought_tolerant": false,
+      "yield_range": "50-100 kg/tree/year",
+      "price_range": "80-150 Rs/kg",
+      "fertilizer_plan": {
+        "nitrogen": "500-800 g/tree",
+        "phosphorus": "200-400 g/tree",
+        "potassium": "300-500 g/tree",
+        "organic": "20-40 kg FYM/tree"
+      },
+      "irrigation": "Regular irrigation, critical during fruit development",
+      "pest_management": "Fruit borer, leaf miner, anthracnose control",
+      "market_tips": "Premium fruit, good export potential"
+    },
+    {
+      "id": "mango",
+      "name": "Mango (local varieties)",
+      "local_name": "आम",
+      "season": "Perennial",
+      "soil_type": "orchards, alluvial pockets",
+      "drought_tolerant": true,
+      "yield_range": "100-200 kg/tree/year",
+      "price_range": "30-80 Rs/kg",
+      "fertilizer_plan": {
+        "nitrogen": "1-2 kg/tree",
+        "phosphorus": "0.5-1 kg/tree",
+        "potassium": "0.5-1 kg/tree",
+        "organic": "50-100 kg FYM/tree"
+      },
+      "irrigation": "Regular irrigation during flowering and fruiting",
+      "pest_management": "Fruit fly, mango hopper, anthracnose control",
+      "market_tips": "Staple fruit, good for local markets and processing"
+    },
+    {
+      "id": "arbi",
+      "name": "Arbi / Colocasia",
+      "local_name": "अरबी",
+      "season": "Kharif",
+      "soil_type": "wet lowlands",
+      "drought_tolerant": false,
+      "yield_range": "150-250 quintals/ha",
+      "price_range": "20-40 Rs/kg",
+      "fertilizer_plan": {
+        "nitrogen": "80-120 kg/ha",
+        "phosphorus": "40-60 kg/ha",
+        "potassium": "60-80 kg/ha",
+        "organic": "10-15 tonnes FYM/ha"
+      },
+      "irrigation": "Regular irrigation, waterlogged conditions",
+      "pest_management": "Leaf blight, corm rot control",
+      "market_tips": "Good for waterlogged areas, high yield potential"
+    },
+    {
+      "id": "paddy",
+      "name": "Paddy (local rice varieties)",
+      "local_name": "धान",
+      "season": "Kharif",
+      "soil_type": "lowland paddies",
+      "drought_tolerant": false,
+      "yield_range": "25-40 quintals/ha",
+      "price_range": "1800-2500 Rs/quintal",
+      "fertilizer_plan": {
+        "nitrogen": "60-80 kg/ha",
+        "phosphorus": "30-40 kg/ha",
+        "potassium": "30-40 kg/ha",
+        "organic": "5-8 tonnes FYM/ha"
+      },
+      "irrigation": "Continuous flooding or alternate wetting and drying",
+      "pest_management": "Stem borer, brown planthopper, blast disease control",
+      "market_tips": "Staple food, government procurement support"
+    },
+    {
+      "id": "maize",
+      "name": "Maize",
+      "local_name": "मक्का",
+      "season": "Kharif",
+      "soil_type": "upland & plains",
+      "drought_tolerant": true,
+      "yield_range": "30-50 quintals/ha",
+      "price_range": "1800-2200 Rs/quintal",
+      "fertilizer_plan": {
+        "nitrogen": "80-120 kg/ha",
+        "phosphorus": "40-60 kg/ha",
+        "potassium": "40-60 kg/ha",
+        "organic": "5-8 tonnes FYM/ha"
+      },
+      "irrigation": "Rainfed with supplemental irrigation",
+      "pest_management": "Stem borer, fall armyworm, leaf blight control",
+      "market_tips": "High yield potential, good for animal feed and human consumption"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "agroai-jharkhand",
+  "version": "1.0.0",
+  "description": "AgroAI Jharkhand Edition - AI-powered agricultural platform for Jharkhand farmers",
+  "main": "index.js",
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"npm run backend:dev\" \"npm run frontend:dev\"",
+    "backend:dev": "cd backend && npm run dev",
+    "frontend:dev": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start",
+    "test": "cd backend && npm test && cd ../frontend && npm test"
+  },
+  "keywords": [
+    "agriculture",
+    "ai",
+    "jharkhand",
+    "farming",
+    "crop-recommendation",
+    "disease-detection",
+    "pwa",
+    "hackathon"
+  ],
+  "author": "AgroAI Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agroai/jharkhand-edition.git"
+  },
+  "bugs": {
+    "url": "https://github.com/agroai/jharkhand-edition/issues"
+  },
+  "homepage": "https://github.com/agroai/jharkhand-edition#readme"
+}

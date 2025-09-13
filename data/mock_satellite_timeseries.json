@@ -1,0 +1,271 @@
+{
+  "satellite_data": {
+    "ndvi_timeseries": [
+      {
+        "date": "2025-01-01",
+        "ndvi": 0.45,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "quality": "good"
+      },
+      {
+        "date": "2025-01-15",
+        "ndvi": 0.52,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "quality": "good"
+      },
+      {
+        "date": "2025-02-01",
+        "ndvi": 0.58,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "quality": "good"
+      },
+      {
+        "date": "2025-02-15",
+        "ndvi": 0.62,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "quality": "good"
+      },
+      {
+        "date": "2025-03-01",
+        "ndvi": 0.68,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "quality": "good"
+      },
+      {
+        "date": "2025-03-15",
+        "ndvi": 0.72,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "quality": "good"
+      },
+      {
+        "date": "2025-04-01",
+        "ndvi": 0.75,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "quality": "good"
+      },
+      {
+        "date": "2025-04-15",
+        "ndvi": 0.78,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "quality": "good"
+      },
+      {
+        "date": "2025-05-01",
+        "ndvi": 0.82,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "quality": "good"
+      },
+      {
+        "date": "2025-05-15",
+        "ndvi": 0.85,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "quality": "good"
+      },
+      {
+        "date": "2025-06-01",
+        "ndvi": 0.88,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "quality": "good"
+      },
+      {
+        "date": "2025-06-15",
+        "ndvi": 0.90,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "quality": "good"
+      },
+      {
+        "date": "2025-07-01",
+        "ndvi": 0.92,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "quality": "good"
+      },
+      {
+        "date": "2025-07-15",
+        "ndvi": 0.89,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "quality": "good"
+      },
+      {
+        "date": "2025-08-01",
+        "ndvi": 0.85,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "quality": "good"
+      },
+      {
+        "date": "2025-08-15",
+        "ndvi": 0.82,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "quality": "good"
+      },
+      {
+        "date": "2025-09-01",
+        "ndvi": 0.78,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "quality": "good"
+      },
+      {
+        "date": "2025-09-15",
+        "ndvi": 0.75,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "quality": "good"
+      }
+    ],
+    "soil_moisture_timeseries": [
+      {
+        "date": "2025-01-01",
+        "soil_moisture": 0.35,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "depth": "0-10cm"
+      },
+      {
+        "date": "2025-01-15",
+        "soil_moisture": 0.38,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "depth": "0-10cm"
+      },
+      {
+        "date": "2025-02-01",
+        "soil_moisture": 0.42,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "depth": "0-10cm"
+      },
+      {
+        "date": "2025-02-15",
+        "soil_moisture": 0.45,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "depth": "0-10cm"
+      },
+      {
+        "date": "2025-03-01",
+        "soil_moisture": 0.48,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "depth": "0-10cm"
+      },
+      {
+        "date": "2025-03-15",
+        "soil_moisture": 0.52,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "depth": "0-10cm"
+      },
+      {
+        "date": "2025-04-01",
+        "soil_moisture": 0.55,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "depth": "0-10cm"
+      },
+      {
+        "date": "2025-04-15",
+        "soil_moisture": 0.58,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "depth": "0-10cm"
+      },
+      {
+        "date": "2025-05-01",
+        "soil_moisture": 0.62,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "depth": "0-10cm"
+      },
+      {
+        "date": "2025-05-15",
+        "soil_moisture": 0.65,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "depth": "0-10cm"
+      },
+      {
+        "date": "2025-06-01",
+        "soil_moisture": 0.68,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "depth": "0-10cm"
+      },
+      {
+        "date": "2025-06-15",
+        "soil_moisture": 0.72,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "depth": "0-10cm"
+      },
+      {
+        "date": "2025-07-01",
+        "soil_moisture": 0.75,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "depth": "0-10cm"
+      },
+      {
+        "date": "2025-07-15",
+        "soil_moisture": 0.78,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "depth": "0-10cm"
+      },
+      {
+        "date": "2025-08-01",
+        "soil_moisture": 0.82,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "depth": "0-10cm"
+      },
+      {
+        "date": "2025-08-15",
+        "soil_moisture": 0.85,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "depth": "0-10cm"
+      },
+      {
+        "date": "2025-09-01",
+        "soil_moisture": 0.88,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "depth": "0-10cm"
+      },
+      {
+        "date": "2025-09-15",
+        "soil_moisture": 0.85,
+        "location": {"lat": 23.3441, "lng": 85.3096},
+        "depth": "0-10cm"
+      }
+    ],
+    "land_cover_classification": {
+      "location": {"lat": 23.3441, "lng": 85.3096},
+      "classification": "Agricultural Land",
+      "confidence": 0.92,
+      "sub_classification": "Crop Land",
+      "area_hectares": 2.5,
+      "last_updated": "2025-09-13T10:00:00Z"
+    },
+    "soil_health_score": {
+      "location": {"lat": 23.3441, "lng": 85.3096},
+      "overall_score": 7.8,
+      "components": {
+        "organic_matter": 6.5,
+        "ph_level": 7.2,
+        "nutrient_content": 8.0,
+        "water_holding_capacity": 7.5,
+        "biological_activity": 8.5
+      },
+      "recommendations": [
+        "Add organic compost to improve soil structure",
+        "Consider crop rotation with legumes",
+        "Monitor pH levels regularly"
+      ],
+      "last_updated": "2025-09-13T10:00:00Z"
+    }
+  },
+  "api_providers": {
+    "sentinel_2": {
+      "enabled": false,
+      "api_key_required": true,
+      "description": "Sentinel-2 satellite data for NDVI and land cover"
+    },
+    "google_earth_engine": {
+      "enabled": false,
+      "api_key_required": true,
+      "description": "Google Earth Engine for satellite data processing"
+    },
+    "nasa_smap": {
+      "enabled": false,
+      "api_key_required": true,
+      "description": "NASA SMAP for soil moisture data"
+    },
+    "mock_data": {
+      "enabled": true,
+      "api_key_required": false,
+      "description": "Mock satellite data for development and demo"
+    }
+  }
+}
